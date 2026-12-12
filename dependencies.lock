@@ -2,7 +2,7 @@ dependencies:
   idf:
     source:
       type: idf
-    version: 5.5.2
+    version: 6.1.0
   lvgl/lvgl:
     component_hash: 096c69af22eaf8a2b721e3913da91918c5e6bf1a762a113ec01f401aa61337a0
     dependencies: []
@@ -25,4 +25,4 @@ direct_dependencies:
 - miraitowa-la/esp_st7735
 manifest_hash: a5d7e321275f2b4ecee78dd31a49f0c7ba134ad1bae3363c4a036f050907c84a
 target: esp32
-version: 2.0.0
+version: 3.0.0

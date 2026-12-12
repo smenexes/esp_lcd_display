@@ -7,7 +7,7 @@
     "--query-driver=**",
     "--compile-commands-dir=c:\\Users\\user\\OneDrive\\Εικόνες\\Έγγραφα\\air mouse\\build"
   ],
-  "idf.currentSetup": "c:\\Users\\user\\esp\\esp-idf-v5.5.2",
+  "idf.currentSetup": "C:\\esp\\v6.1\\esp-idf",
   "idf.openOcdConfigs": [
     "interface/ftdi/esp32_devkitj_v1.cfg",
     "target/esp32.cfg"
