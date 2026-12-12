@@ -10,8 +10,19 @@ dependencies:
       registry_url: https://components.espressif.com/
       type: service
     version: 9.2.2
+  miraitowa-la/esp_st7735:
+    component_hash: 01fb1b218ccc9891baf3131eefa26d3cf025d65be7ee3ecf8809a9b10cba3e7a
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 0.1.1
 direct_dependencies:
 - lvgl/lvgl
-manifest_hash: 6067a6ccca411924dd646359554cdc03f950e09b20e5398f68618be59dc472f9
+- miraitowa-la/esp_st7735
+manifest_hash: a5d7e321275f2b4ecee78dd31a49f0c7ba134ad1bae3363c4a036f050907c84a
 target: esp32
 version: 2.0.0
